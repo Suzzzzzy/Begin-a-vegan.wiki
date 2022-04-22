@@ -5,7 +5,7 @@
 ##### 1. 프로젝트 주제
 식탁에서 온실가스 줄이기 (육류 소비 지양)
 
-##### 2. 엔드유저에게 보이는 웹 서비스 타이틀 및 한 줄 소개
+##### 2. 엔드 유저에게 보이는 웹 서비스 타이틀 및 한 줄 소개
 - Begin a Vegan, 식탁에서부터 환경 보호를 시작해 보세요
 - 환경 보호를 위해 채식주의에 대한 정보와 커뮤니티를 제공합니다.
 
@@ -17,14 +17,14 @@
 | `프론트엔드` | 김수연 | 김원후 | 이시은 |
 
 
-## Ⅱ. 데이터세트
+## Ⅱ. 데이터 세트
 
 ##### 1. 사용할 데이터 세트 및 링크
-[Temperature change](https://www.kaggle.com/datasets/sevgisarac/temperature-change)  
-[Global Sea Level 1993 - 2021](https://www.kaggle.com/datasets/kkhandekar/global-sea-level-1993-2021)    
-[Greenhouse Gas Emissions Data 1990-2018](https://www.kaggle.com/datasets/saurabhshahane/green-house-gas-historical-emission-data)   
-[World Meat Production 1961-2018](https://www.kaggle.com/datasets/pragadesh06/meat-production-datasets1961-2018)   
-[Worldwide Meat Consumption from 1991](https://www.kaggle.com/datasets/vagifa/meatconsumption)    
+- [Temperature change](https://www.kaggle.com/datasets/sevgisarac/temperature-change)  
+- [Global Sea Level 1993 - 2021](https://www.kaggle.com/datasets/kkhandekar/global-sea-level-1993-2021)    
+- [Greenhouse Gas Emissions Data 1990-2018](https://www.kaggle.com/datasets/saurabhshahane/green-house-gas-historical-emission-data)   
+- [World Meat Production 1961-2018](https://www.kaggle.com/datasets/pragadesh06/meat-production-datasets1961-2018)   
+- [Worldwide Meat Consumption from 1991](https://www.kaggle.com/datasets/vagifa/meatconsumption)    
 
 ##### 2. 사용할 데이터 세트를 통해 얻고자 하는 인사이트
 - 2-1. 과거에서 현재로 올수록 온실가스의 양은 점점 증가하고, 해수면은 상승했을 것이다.   
