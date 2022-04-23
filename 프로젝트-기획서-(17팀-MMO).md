@@ -128,6 +128,6 @@
 - 지구온난화 가속을 막기 위해 일상생활에서 육류 소비 및 섭취를 줄이자. 
 
 ##### 3. 스토리보드 & 시나리오
-- 와이어프레임을 작성하여 링크를 삽입합니다. (whimsical, figma 등)
+- [와이어프레임 (whimsical)](https://whimsical.com/begin-a-vegan-Tuc5QEqhXpeKSi6iQ2yNEf)
 
 <br />
