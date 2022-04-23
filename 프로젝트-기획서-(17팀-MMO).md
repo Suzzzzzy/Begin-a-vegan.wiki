@@ -42,8 +42,25 @@
   - 육류 생산/소비량이 많은 나라가 온실가스 배출량도 많을 것이다. (데이터 분석을 통해 얻고자 하는 인사이트 2)
 
 ##### 2. 엘리스에서 배운 데이터분석 기술, 알고리즘 및 라이브러리 사용 계획
+- 2-1. 데이터 분석 기술
+  - 데이터 전처리(IQR 활용한 이상치 제거)
+- 2-2. 알고리즘
+  - scaling
+- 2-3. 라이브러리
+  - numpy
+  - pandas
+  - seaborn
+  - matplotlib
+  - scikit-learn
 
 ##### 3. 데이터 분석 종류 (시각화, 통계 대시보드 등)
+- 데이터 시각화
+  - bar plot
+  - scatter plot
+  - line plot
+  - box plot
+  - pair plot
+  - hitmap
 
 ## Ⅳ. 서비스 설명
 
